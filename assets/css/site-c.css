@@ -667,3 +667,27 @@ footer.cf .wrap{display:block}
 .hc-afig-p{text-align:center}
 .hc-afig-p img{width:auto;max-width:100%;max-height:520px;aspect-ratio:auto;margin:0 auto}
 .hc-article .hc-abody p{margin:0 0 1.2em}
+
+/* 試堂登記表（2026-12-08） */
+.hc-form{max-width:720px;margin:0 auto;text-align:left;background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,4vw,34px)}
+.hc-form fieldset{border:0;margin:0 0 18px;padding:0}
+.hc-form legend{font-family:var(--serif-zh);font-weight:600;font-size:18px;margin-bottom:10px}
+.hc-form label{display:block;font-size:14px;margin-bottom:12px}
+.hc-form input:not([type=checkbox]),.hc-form select,.hc-form textarea{display:block;width:100%;margin-top:5px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;color:var(--navy);background:var(--paper)}
+.hc-form input:focus,.hc-form select:focus,.hc-form textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.hc-form .row2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.hc-form .row3{display:grid;grid-template-columns:2fr 1fr 1fr;gap:0 14px}
+@media (max-width:600px){.hc-form .row2,.hc-form .row3{grid-template-columns:1fr}}
+.hc-form .checks{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:14px}
+.hc-form .checks .lab{flex-basis:100%;font-size:14px}
+.hc-form .checks label,.hc-form .agree{display:flex;gap:8px;align-items:flex-start;margin:0}
+.hc-form .agree{font-size:13px;color:var(--muted)}
+.hc-form .agree a{text-decoration:underline}
+.hc-form .req{color:var(--terra)}
+.hc-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.hc-form .btn{width:100%;margin-top:6px}
+.hc-form .btn[disabled]{opacity:.6}
+.hc-form-err{background:#fbeae6;color:#8a3324;border-radius:8px;padding:10px 12px;margin:0 0 12px!important;font-size:14px}
+.hc-form-alt{text-align:center;font-size:13px;margin:14px 0 0!important}
+.hc-form-done{max-width:560px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px}
+.hc-form-done h3{font-size:22px;margin-bottom:8px}

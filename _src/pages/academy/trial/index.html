@@ -7,7 +7,7 @@
     <span class="caps">Open Day · Trial Class</span>
     <h1 class="hc-one-line" style="--n:4">體驗試堂</h1>
     <p class="sub">每月招生日舉行，名額有限。狗狗初體驗上學、認識新朋友；導師會為牠進行入學評估，你會帶走專屬評估報告。一起了解毛孩，再決定。</p>
-    <div><a class="btn btn-navy" href="https://wa.me/85294596420">WhatsApp 報名試堂</a></div>
+    <div><a class="btn btn-navy" href="#book">網上登記試堂</a> <a class="btn btn-line" href="https://wa.me/85294596420?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%A0%B1%E5%90%8D%E9%AB%94%E9%A9%97%E8%A9%A6%E5%A0%82%EF%BC%88%E7%B6%B2%E7%AB%99%E8%A9%A6%E5%A0%82%E9%A0%81%EF%BC%89">WhatsApp 查詢</a></div>
   </div>
   <div class="ph">
     <img data-slot="trial-hero-1" src="/assets/img/dog-kindergarten-trial-day-hong-kong.jpg" alt="狗狗第一天上學">
@@ -61,7 +61,7 @@
 <section class="hc-sec" id="faq" style="padding-top:0">
   <div class="wrap hc-faq">
     <div class="hc-head"><div><span class="caps">FAQ</span><h2>常見問題</h2></div></div>
-    <details><summary>如何報名體驗試堂？</summary><p>請透過 WhatsApp 查詢最近的招生日日期及名額；完成預約後即確認名額。</p></details>
+    <details><summary>如何報名體驗試堂？</summary><p>可於本頁 <a href="#book">網上登記</a>，或透過 WhatsApp 查詢。我們會聯絡你確認最近的招生日日期及名額；確認後即保留名額。</p></details>
     <details><summary>家長需要全程陪同嗎？</summary><p>家長會一同參加家長小課堂；進行入學評估時，家長需短暫離開，讓導師觀察狗狗與同伴相處的真實表現。</p></details>
     <details><summary>我的狗狗會吠其他狗或很膽小，可以參加嗎？</summary><p>可以。試堂的互動循序漸進，導師會按狗狗的狀態安排距離與節奏，不會勉強牠立即社交。</p></details>
     <details><summary>如何更改或取消試堂？</summary><p>請於試堂前最少 24 小時以 WhatsApp 通知導師。</p></details>
@@ -70,10 +70,97 @@
 
 <section class="hc-sec hc-invite" id="book">
   <div class="wrap">
-    <h2>名額有限，歡迎預約</h2>
-    <p>透過 WhatsApp 查詢最近的招生日日期。</p>
-    <a class="btn btn-navy" href="https://wa.me/85294596420">WhatsApp 報名試堂</a>
+    <h2>登記體驗試堂</h2>
+    <p>填寫以下資料，我們會於 1 個工作天內以 WhatsApp 聯絡你，確認最近的招生日日期及名額。</p>
+    <form class="hc-form" id="trialForm" novalidate>
+      <fieldset>
+        <legend>家長資料</legend>
+        <div class="row2">
+          <label>家長稱呼 <span class="req">*</span><input name="ownerName" required maxlength="60" autocomplete="name"></label>
+          <label>WhatsApp 電話 <span class="req">*</span><input name="whatsapp" required inputmode="numeric" maxlength="11" placeholder="8 位香港電話" autocomplete="tel"></label>
+        </div>
+        <label>電郵（選填）<input name="email" type="email" maxlength="100" autocomplete="email"></label>
+      </fieldset>
+      <fieldset>
+        <legend>狗狗資料</legend>
+        <div class="row2">
+          <label>狗狗名字 <span class="req">*</span><input name="dogName" required maxlength="60"></label>
+          <label>品種 <span class="req">*</span><input name="dogBreed" required maxlength="60" placeholder="例如：柴犬、唐狗"></label>
+        </div>
+        <div class="row3">
+          <label>年齡 <span class="req">*</span><select name="dogAge" required><option value="">請選擇</option><option>4 至 5 個月</option><option>6 個月至 1 歲</option><option>1 至 3 歲</option><option>3 至 7 歲</option><option>7 歲或以上</option></select></label>
+          <label>性別<select name="dogGender"><option value="">請選擇</option><option>男</option><option>女</option></select></label>
+          <label>已絕育<select name="dogNeutered"><option value="">請選擇</option><option>是</option><option>否</option></select></label>
+        </div>
+        <label>疫苗 <span class="req">*</span><select name="vaccine" required><option value="">請選擇</option><option>已打五合一及狂犬病疫苗</option><option>已打五合一，未打狂犬病疫苗</option><option>未完成基本疫苗</option><option>不確定</option></select></label>
+      </fieldset>
+      <fieldset>
+        <legend>想了解的情況</legend>
+        <div class="checks" data-name="concerns">
+          <label><input type="checkbox" value="見到其他狗會吠或撲">見到其他狗會吠或撲</label>
+          <label><input type="checkbox" value="怕生、膽小">怕生、膽小</label>
+          <label><input type="checkbox" value="太興奮、停不下來">太興奮、停不下來</label>
+          <label><input type="checkbox" value="想打好社交基礎">想打好社交基礎</label>
+          <label><input type="checkbox" value="其他">其他（可在備注說明）</label>
+        </div>
+        <label>狗狗曾經咬人或咬狗嗎？ <span class="req">*</span><select name="biteHistory" required><option value="">請選擇</option><option>沒有</option><option>有（請在備注簡單說明）</option><option>不確定</option></select></label>
+        <div class="checks" data-name="preferredTime">
+          <span class="lab">方便的日子（可選多項）</span>
+          <label><input type="checkbox" value="平日">平日</label>
+          <label><input type="checkbox" value="週末">週末</label>
+          <label><input type="checkbox" value="公眾假期">公眾假期</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <label>你是如何認識 Pawradise？ <span class="req">*</span><select name="source" required><option value="">請選擇</option><option>Instagram</option><option>Facebook</option><option>小紅書</option><option>Google 搜尋或地圖</option><option>AI 搜尋（如 ChatGPT、Gemini）</option><option>朋友或家人介紹</option><option>曾使用 Pawradise 其他服務</option><option>狗狗呈分試或學校活動</option><option>品種群組或寵物社群</option><option>路過學校</option><option>其他</option></select></label>
+        <label>備注（選填）<textarea name="remarks" maxlength="500" rows="3" placeholder="例如狗狗的情況、想問的問題"></textarea></label>
+        <label class="hp" aria-hidden="true">請勿填寫<input name="website" tabindex="-1" autocomplete="off"></label>
+        <label class="agree"><input type="checkbox" name="agree" required>我同意 Pawradise 以 WhatsApp 或電郵聯絡我，安排試堂事宜（詳見 <a href="/privacy/">私隱政策</a>）。</label>
+      </fieldset>
+      <p class="hc-form-err" id="trialErr" role="alert" hidden></p>
+      <button class="btn btn-navy" type="submit" id="trialBtn">提交登記</button>
+      <p class="hc-form-alt">想直接查詢？<a href="https://wa.me/85294596420?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E5%A0%B1%E5%90%8D%E9%AB%94%E9%A9%97%E8%A9%A6%E5%A0%82%EF%BC%88%E7%B6%B2%E7%AB%99%E8%A9%A6%E5%A0%82%E9%A0%81%EF%BC%89">WhatsApp 我們</a></p>
+    </form>
+    <div class="hc-form-done" id="trialDone" hidden>
+      <h3>已收到你的登記</h3>
+      <p>我們會於 1 個工作天內以 WhatsApp 聯絡你，確認招生日日期及名額。登記編號：<b id="trialRef"></b></p>
+    </div>
   </div>
 </section>
+<script>
+(function(){
+  var API='https://script.google.com/macros/s/AKfycbz3M2vUVloPLx4Z3Kx0z6pJ7ccR507PRZwe-yiEmHtp-URgPWHSlk6mfBDrqsHp7pisEg/exec';
+  var KEY='pw_utm';
+  try{
+    var q=new URLSearchParams(location.search);
+    if(q.get('utm_source')){sessionStorage.setItem(KEY,JSON.stringify({s:q.get('utm_source')||'',m:q.get('utm_medium')||'',c:q.get('utm_campaign')||'',l:location.pathname+location.search,r:document.referrer||''}));}
+  }catch(e){}
+  var f=document.getElementById('trialForm'); if(!f) return;
+  var err=document.getElementById('trialErr'), btn=document.getElementById('trialBtn');
+  function show(m){err.textContent=m;err.hidden=false;err.scrollIntoView({behavior:'smooth',block:'center'});}
+  function checked(n){return [].map.call(f.querySelectorAll('[data-name="'+n+'"] input:checked'),function(i){return i.value}).join('、');}
+  f.addEventListener('submit',function(e){
+    e.preventDefault(); err.hidden=true;
+    var v=function(n){return (f.elements[n].value||'').trim();};
+    var phone=v('whatsapp').replace(/\D/g,'').replace(/^852/,'');
+    if(!v('ownerName')||!v('dogName')||!v('dogBreed')||!v('dogAge')||!v('vaccine')||!v('biteHistory')||!v('source')) return show('請填寫所有標示 * 的項目。');
+    if(!/^\d{8}$/.test(phone)) return show('請輸入 8 位香港電話號碼。');
+    if(!f.elements.agree.checked) return show('請剔選同意聯絡。');
+    var u={}; try{u=JSON.parse(sessionStorage.getItem(KEY)||'{}')}catch(x){}
+    var payload={action:'submit_trial',ownerName:v('ownerName'),whatsapp:phone,email:v('email'),dogName:v('dogName'),dogBreed:v('dogBreed'),dogAge:v('dogAge'),dogGender:v('dogGender'),dogNeutered:v('dogNeutered'),vaccine:v('vaccine'),concerns:checked('concerns'),biteHistory:v('biteHistory'),preferredTime:checked('preferredTime'),source:v('source'),remarks:v('remarks'),website:v('website'),utmSource:u.s||'',utmMedium:u.m||'',utmCampaign:u.c||'',landingPage:u.l||location.pathname,referrer:u.r||document.referrer||''};
+    btn.disabled=true; btn.textContent='提交中…';
+    fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)})
+      .then(function(r){return r.json();})
+      .then(function(res){
+        if(res&&res.success){
+          f.hidden=true; document.getElementById('trialRef').textContent=res.ref||'—';
+          document.getElementById('trialDone').hidden=false;
+          if(window.gtag) gtag('event','trial_signup',{source:payload.source,utm_source:payload.utmSource});
+        } else { show((res&&res.error)||'提交未成功，請稍後再試，或直接 WhatsApp 9459 6420。'); btn.disabled=false; btn.textContent='提交登記'; }
+      })
+      .catch(function(){ show('網絡出現問題，請稍後再試，或直接 WhatsApp 9459 6420。'); btn.disabled=false; btn.textContent='提交登記'; });
+  });
+})();
+</script>
 
 </div>
