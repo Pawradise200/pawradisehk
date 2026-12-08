@@ -28,7 +28,7 @@
 ## 上線前（第 7 步）要做
 - 所有頁拎走 `draft`
 - 刪舊檔：`support.js`、`images/`
-- 開 Google Search Console＋Google Analytics，加代碼
+- ~~開 Google Search Console＋Google Analytics，加代碼~~（2026-12-08 已加，評估 ID：G-C39ETJJGZJ，喺 `_src/layout.html`；撳 WhatsApp 會記錄 `whatsapp_click` 事件）
 
 ## 家長指南（/guide/）
 - 每篇＝`_src/pages/guide/<英文網址>/index.html`，參考範例 `dog-not-playing-with-other-dogs/`
