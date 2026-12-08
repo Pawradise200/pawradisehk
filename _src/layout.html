@@ -23,6 +23,14 @@
 <link rel="stylesheet" href="/assets/css/site.css">
 <link rel="stylesheet" href="/assets/css/site-c.css">
 {{jsonld}}
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C39ETJJGZJ"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-C39ETJJGZJ');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href;
+if(h.indexOf('wa.me/')>-1){gtag('event','whatsapp_click',{link_url:h,page_path:location.pathname,link_text:(a.textContent||'').trim().slice(0,50)});}
+else if(h.indexOf('instagram.com')>-1){gtag('event','instagram_click',{link_url:h,page_path:location.pathname});}});
+</script>
 </head>
 <body>
 <a class="skip" href="#main">{{skip_text}}</a>
